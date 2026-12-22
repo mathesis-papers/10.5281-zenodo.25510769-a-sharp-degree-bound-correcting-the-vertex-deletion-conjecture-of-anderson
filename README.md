@@ -5,13 +5,15 @@
 We refute the vertex deletion bound in Conjecture 2.7 of Anderson, Dravec, Johnston and Kuenzel (arXiv:2311.16307v1, §2, p. 7) by giving a sharp bound via directed path reversals. If deleting a vertex of degree d leaves a connected graph containing a cycle, the largest possible drop in upper orientable total domination is d+1 for d≥2 and one for d=1. Equality occurs even for unicyclic remainders.
 
 - PDF: [frozen public file](paper.pdf)
+- DOI: [https://doi.org/10.5281/zenodo.25510770](https://doi.org/10.5281/zenodo.25510770)
+- Concept DOI: [https://doi.org/10.5281/zenodo.25510769](https://doi.org/10.5281/zenodo.25510769)
 - License: CC-BY-4.0
 - Version: 2
 - Mathesis record: [anderson-et-al-2023-orientable-total-domination-conjecture-2-7](https://mathesis-omega-research.apps.chrono-ai.fun/papers/anderson-et-al-2023-orientable-total-domination-conjecture-2-7?version=2)
 
 ## How to cite
 
-Haobo Ma, Wenlin Zhang (2026). A sharp degree bound correcting the vertex deletion conjecture of Anderson, Dravec, Johnston and Kuenzel on upper orientable total domination. Mathesis, version 2. https://mathesis-omega-research.apps.chrono-ai.fun/papers/anderson-et-al-2023-orientable-total-domination-conjecture-2-7?version=2
+Haobo Ma, Wenlin Zhang (2026). A sharp degree bound correcting the vertex deletion conjecture of Anderson, Dravec, Johnston and Kuenzel on upper orientable total domination. Mathesis, version 2. https://doi.org/10.5281/zenodo.25510770
 
 ## Statement progress
 
