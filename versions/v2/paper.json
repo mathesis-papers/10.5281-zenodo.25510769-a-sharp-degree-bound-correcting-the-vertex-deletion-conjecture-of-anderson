@@ -1,0 +1,69 @@
+{
+  "files": {
+    "pdf": {
+      "bytes": 59468,
+      "matches_public": true,
+      "path": "paper.pdf",
+      "public_sha256": "d5405571d11b5efd947111b6a864e7910a19e56d50d99e1a9bb0989911870907",
+      "sha256": "d5405571d11b5efd947111b6a864e7910a19e56d50d99e1a9bb0989911870907"
+    },
+    "source": {
+      "bytes": 4803,
+      "matches_public": true,
+      "path": "source.archive",
+      "public_sha256": "0f32f809f4664583f7f49e340fca20c6bafac15eba15d2c16590f8f3439583dd",
+      "sha256": "0f32f809f4664583f7f49e340fca20c6bafac15eba15d2c16590f8f3439583dd"
+    }
+  },
+  "source_identity": "Mathesis public projection",
+  "work": {
+    "abstract_text": "We refute the vertex deletion bound in Conjecture 2.7 of Anderson, Dravec, Johnston and Kuenzel (arXiv:2311.16307v1, §2, p. 7) by giving a sharp bound via directed path reversals. If deleting a vertex of degree d leaves a connected graph containing a cycle, the largest possible drop in upper orientable total domination is d+1 for d≥2 and one for d=1. Equality occurs even for unicyclic remainders.",
+    "authors": [
+      {
+        "affiliation": "ChronoAI Pte Ltd, Singapore",
+        "name": "Haobo Ma"
+      },
+      {
+        "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+        "name": "Wenlin Zhang"
+      }
+    ],
+    "concept_doi": null,
+    "current_version": 2,
+    "doi": null,
+    "kind": "note",
+    "lean_source": {
+      "revision": "841a70f9d4ad002247562940bc2e10f24200d499",
+      "url": "https://github.com/the-omega-institute/trureturing/blob/841a70f9d4ad002247562940bc2e10f24200d499/D5/S3/Combinatorics/Graph/Domination/AndersonEtAlOrientableDeletionRefutation.lean"
+    },
+    "license": "CC-BY-4.0",
+    "msc": [],
+    "pdf": {
+      "bytes": 59468,
+      "sha256": "d5405571d11b5efd947111b6a864e7910a19e56d50d99e1a9bb0989911870907",
+      "url": "/api/v1/collected-papers/anderson-et-al-2023-orientable-total-domination-conjecture-2-7/files/pdf?version=2"
+    },
+    "previous_version": null,
+    "publication": "public",
+    "published_on": "2026-12-22T02:40:53.659924111Z",
+    "record": "anderson-et-al-2023-orientable-total-domination-conjecture-2-7",
+    "repository_name": "10.5281-zenodo.25510769-a-sharp-degree-bound-correcting-the-vertex-deletion-conjecture-of-anderson",
+    "source": {
+      "bytes": 4803,
+      "sha256": "0f32f809f4664583f7f49e340fca20c6bafac15eba15d2c16590f8f3439583dd",
+      "url": "/api/v1/collected-papers/anderson-et-al-2023-orientable-total-domination-conjecture-2-7/files/source?version=2"
+    },
+    "title": "A sharp degree bound correcting the vertex deletion conjecture of Anderson, Dravec, Johnston and Kuenzel on upper orientable total domination",
+    "versions": [
+      {
+        "changelog": null,
+        "previous_version": null,
+        "published_on": "2026-12-22T02:40:53.659924111Z",
+        "revision": "2",
+        "version": 2,
+        "version_label": null
+      }
+    ],
+    "work": "anderson-et-al-2023-orientable-total-domination-conjecture-2-7"
+  }
+}

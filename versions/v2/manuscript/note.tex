@@ -1,0 +1,226 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,booktabs,array}
+\usepackage[margin=1in]{geometry}
+\usepackage[colorlinks=true,allcolors=blue]{hyperref}
+\usepackage{xurl}
+\hypersetup{pdftitle={A sharp degree bound correcting the vertex deletion conjecture of Anderson, Dravec, Johnston and Kuenzel on upper orientable total domination},pdfauthor={Haobo Ma; Wenlin Zhang},pdfsubject={Graph orientations and vertex deletion; CC BY 4.0}}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{conjecture}[theorem]{Conjecture}
+\newtheorem{example}[theorem]{Example}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\newcommand{\DOM}{\operatorname{DOM}_t}
+\title{A sharp degree bound correcting the vertex deletion conjecture of Anderson, Dravec, Johnston and Kuenzel on upper orientable total domination}
+\author{Haobo Ma\\\small ChronoAI Pte Ltd, Singapore
+\and Wenlin Zhang\\\small National University of Singapore; ChronoAI Pte Ltd, Singapore}
+\date{20 December 2026}
+
+\begin{document}
+\maketitle
+\begin{abstract}
+We refute the vertex deletion bound in Conjecture 2.7 of Anderson,
+Dravec, Johnston and Kuenzel
+(\href{https://arxiv.org/pdf/2311.16307v1}{arXiv:2311.16307v1}, \S2, p.~7)
+by giving a sharp bound via directed path reversals. If deleting a vertex
+of degree $d$ leaves a connected graph containing a cycle, the largest
+possible drop in upper orientable total domination is $d+1$ for $d\ge2$
+and one for $d=1$. Equality occurs even for unicyclic remainders.
+\end{abstract}
+
+\section{The deletion conjecture}
+How much can one vertex contribute to upper orientable total domination?
+The answer depends on its degree. The extra unit beyond the degree comes
+from the need to dominate the deleted vertex itself.
+
+Following \cite{A}, let $\mathcal C$ consist of finite simple connected
+graphs containing a cycle. An orientation directs each edge one way.
+It is \emph{valid} if every vertex has an in-neighbor. Such an orientation
+exists for every graph in $\mathcal C$: direct a cycle cyclically, direct
+a spanning forest rooted on it outwards, and direct the other edges
+arbitrarily. A total dominating set (TD-set) of an orientation $D$
+supplies an in-neighbor to every vertex, including its own members.
+Write $\gamma_t(D)$ for its minimum size and $\DOM(G)$ for the maximum
+of $\gamma_t(D)$ over valid orientations of $G$.
+Conjecture 2.7 of \cite[p.~7]{A} reads
+\begin{quote}
+Let $G$ be a graph in $\mathcal C$ and $v\in V(G)$ such that
+$G-v\in\mathcal C$. Then $\DOM(G)\le\DOM(G-v)+1$.
+\end{quote}
+
+Hansen, Lai and Yue \cite[Lemma 11, p.~177]{H} state this inequality
+in the notation $\mathrm{DOM}_1$. As observed in \cite[p.~6]{A}, the
+proof of this direction has a gap. Adding an in-neighbor of $v$ extends
+a TD-set of $D-v$ to one of $D$, but $D-v$ may have vertices of
+indegree zero and hence no TD-set. Lemma 2.10 of \cite[p.~8]{A}
+selects a vertex for which the extension works. We keep $v$ fixed.
+
+\begin{theorem}\label{main}
+Let $G$ be a finite simple connected graph and $v$ a vertex of degree
+$d$ such that $G-v$ is connected and contains a cycle. For the upper
+orientable total domination number $\DOM$, the sharp bounds are
+\[
+ 0\le\DOM(G)-\DOM(G-v)\le
+ \begin{cases}1&d=1,\\ d+1&d\ge2.\end{cases}
+\]
+The upper bound is attained for every $d\ge1$ with $G-v$ unicyclic.
+\end{theorem}
+
+\section{Reversing a path}
+Call a vertex of indegree zero a source. We first allow sources and
+ask for a set that supplies an in-neighbor to every other vertex.
+
+\begin{lemma}\label{repair}
+Let $D$ be any orientation of a finite simple connected graph $H$
+containing a cycle. If $D$ has $s$ sources, some set of at most
+$\DOM(H)+s$ vertices supplies an in-neighbor in $D$ to every nonsource,
+where $\DOM(H)$ is the upper orientable total domination number.
+\end{lemma}
+\begin{proof}
+Induct on $s$. For $s=0$ take a minimum TD-set. Otherwise choose a
+source $x$ and let $R$ consist of all vertices reachable from $x$,
+including $x$. No arc leaves $R$. If $R$ is proper, the connected
+graph on $R$ has at least $|R|-1$ edges and at least one arc enters
+$R$ from outside. If $R=V(H)$, the cycle gives at least $|R|$ edges.
+In either case the sum of indegrees on $R$ is at least $|R|$.
+Since $x$ contributes zero, some vertex in $R$ has indegree at least two.
+
+Take a shortest directed path $x=x_0,x_1,\ldots,x_m$ from $x$ to
+any such vertex. Each internal vertex has indegree one. Reverse the
+path. Now $x$ has indegree one, $x_m$ still has positive indegree,
+and the remaining indegrees are unchanged. Apply induction to obtain
+a set $S$ for the reversed orientation with $|S|\le\DOM(H)+s-1$.
+For $0\le i<m$, the only in-neighbor of $x_i$ is now $x_{i+1}$,
+so $x_1,\ldots,x_m$ all belong to $S$. In the original orientation,
+$S\cup\{x_0\}$ therefore supplies a predecessor to each of
+$x_1,\ldots,x_m$. Off the path nothing changed.
+\end{proof}
+
+\begin{proof}[Proof of the inequalities in Theorem~\ref{main}]
+Put $H=G-v$. Directing all new edges into $v$ extends a maximizing
+orientation of $H$ without letting $v$ dominate any vertex. This proves
+the lower bound as in \cite[Lemma 11]{H}. It is attained, for instance,
+by adding a leaf to a triangle \cite[Proposition 2.3]{A}.
+
+Now take a valid orientation $D$ of $G$ with $\gamma_t(D)=\DOM(G)$.
+Choose an arc $u\to v$. The $s$ sources of $D-v$ are out-neighbors
+of $v$, so $s\le d-1$. If $s=0$, add $u$ to a minimum TD-set of
+$D-v$, at cost at most one. This includes $d=1$. Otherwise use
+Lemma~\ref{repair} on $D-v$ and add $v$ to dominate its sources
+and $u$ to dominate $v$. Thus
+\[
+ \DOM(G)\le\DOM(H)+s+2\le\DOM(H)+d+1.\qedhere
+\]
+\end{proof}
+
+\section{Equality and the intermediate values}
+For $d=1$ attach a path of length two to a triangle and delete the
+free end. The values are four and three by \cite[Proposition 2.3]{A}.
+
+For $k\ge1$ start with a triangle $ryzr$ and a new vertex $v$.
+Join $v$ to $r$ by $k$ paths $va_i b_i r$, attaching a leaf $c_i$
+to each $b_i$. Make one of two additions, always using distinct new
+vertices and no further edges. For $G_k$ add $zv$. For $J_k$
+add the path $ruv$ and a leaf $w$ at $z$. In both graphs
+$\deg(v)=k+1$ and deleting $v$ leaves a connected unicyclic graph.
+Its nonleaves are $r,y,z,b_1,\ldots,b_k$, so the value after
+deletion is $k+3$ by \cite[Proposition 2.3, p.~5]{A}.
+
+Direct the common edges by
+\[
+ r\to y\to z\to r,\qquad v\to a_i\to b_i\to r,\qquad b_i\to c_i .
+\]
+Use $z\to v$ in $G_k$ and $r\to u\to v$, $z\to w$ in $J_k$.
+Every vertex receives an arc. The unique predecessors of $y,z$
+force $r,y$ into every TD-set. Vertex $z$ is forced by $v$ or $w$,
+respectively. Each $a_i,b_i,c_i$ forces its sole predecessor, and
+in $J_k$ vertex $v$ also forces $u$. Thus every nonleaf is necessary.
+In any valid orientation leaves are sinks, so the nonleaves always
+suffice. Consequently
+\[
+ \DOM(G_k)=2k+4,\qquad \DOM(J_k)=2k+5.
+\]
+The drops are $d$ and $d+1$, respectively, for $d=k+1$.
+This completes the sharpness proof of Theorem~\ref{main}.
+
+\begin{corollary}
+For $k\ge1$, take a triangle $ryzr$, paths $va_i b_i r$ with a
+leaf $c_i$ at $b_i$ for $1\le i\le k$, and either the edge $zv$
+or the path $ruv$ and a leaf at $z$. All added vertices are distinct
+except for the common endpoints. The minimum TD-set sizes over valid
+orientations fill the integer intervals $[k+3,2k+4]$ and $[k+4,2k+5]$,
+respectively.
+\end{corollary}
+\begin{proof}
+Every TD-set contains all $b_i$ and contains a directed cycle, by
+following predecessors. A cycle using $b_i$ includes $r,a_i,v$,
+and in $J_k$ also $u$ or another $a_j$. The only cycle avoiding
+all $b_i$ is the triangle. In $J_k$ a set containing this triangle
+still needs $u$ or some $a_i$ to dominate $v$. These give the lower
+endpoints.
+
+Keep the displayed directions except that on the last $k-t$ paths
+use $r\to b_i\to a_i$, for $0\le t\le k$. The triangle vertices
+and all $b_i$ remain forced, as does $u$ when present. For $t=0$
+these vertices suffice. For $t>0$ one must also take $v,a_1,\ldots,a_t$
+to feed $a_1,b_1,\ldots,b_t$, and the resulting set suffices.
+For the missing increment of one, start at $t=0$ and reverse only
+$b_1\to a_1$. This forces $v$ and leaves $r\to b_1$ intact.
+\end{proof}
+These orientations illustrate the interpolation property on two families.
+Anderson et al.\ \cite[Conjecture 3.1, p.~9]{A} attribute the general
+conjecture to Holley, Lai and Yue \cite{L}.
+
+\section{A six-vertex counterexample}
+Let $F$ consist of the cycles $0120$ and $03540$ meeting only at $0$.
+Deleting $5$ leaves a triangle with two leaves at $0$, so $\DOM(F-5)=3$
+by \cite[Proposition 2.3, p.~5]{A}. Direct both cycles in the displayed order.
+The vertices $0,1,3,5$ are forced by $1,2,5,4$, and one of $2,4$ is
+needed to dominate $0$. Thus $\gamma_t=5$. In any valid orientation
+the seven arcs give one vertex of indegree two and five of indegree one.
+If there is a sink, omit it. Otherwise every vertex sends an arc, so
+only one vertex sends two. One of the two in-neighbors of the vertex
+of indegree two therefore has outdegree one and can be omitted.
+Hence $\DOM(F)=5>3+1$.
+
+The value for $F$ also follows from Bl\'azsik and Nagy
+\cite[Theorem 1.3, p.~3]{B}, who answer \cite[Problem 1, p.~21]{A}.
+Removing edge $04$ leaves a triangle with a pendant path $0354$
+in their family $\mathcal F_1$. Restoring the edge at the leaf $4$
+puts $F$ in $\mathcal F_3$.
+
+\paragraph{Formal scope.}
+In the \href{https://github.com/the-omega-institute/trureturing/blob/841a70f9d4ad002247562940bc2e10f24200d499/D5/S3/Combinatorics/Graph/Domination/AndersonEtAlOrientableDeletionRefutation.lean}{Lean source},
+\texttt{graph\_value} and \texttt{deletion\_value} compute the two maxima
+for $F$ and its induced deletion by finite enumeration.
+The theorem \texttt{result} uses them and the connectivity and cycle
+witnesses to prove the negation of Conjecture 2.7.
+The degree bound, path reversal, sharpness and family calculations have written proofs.
+
+\begin{thebibliography}{9}
+\bibitem{A} S.~E. Anderson, T. Dravec, D. Johnston and K. Kuenzel,
+\emph{Orientable total domination in graphs},
+\href{https://arxiv.org/abs/2311.16307v1}{arXiv:2311.16307v1} (2023).
+\bibitem{B} Z.~L. Bl\'azsik and L.~V. Nagy,
+\emph{Characterization of graphs with orientable total domination number
+equal to $|V|-1$},
+\href{https://arxiv.org/abs/2411.04560v1}{arXiv:2411.04560v1} (2024).
+\bibitem{H} L. Hansen, Y.-L. Lai and B.~Q. Yue,
+\href{https://combinatorialpress.com/jcmcc-articles/volume-029/orientable-open-domination-of-graphs/}{\emph{Orientable Open Domination of Graphs}},
+J. Combin. Math. Combin. Comput. \textbf{29} (1999), 159--181.
+\bibitem{L} L. Holley, Y.-L. Lai and B.~Q. Yue,
+\href{https://zbmath.org/?q=an:0897.05052}{\emph{Orientable step domination in graphs}},
+Congressus Numerantium \textbf{117} (1996), 129--143.
+\end{thebibliography}
+
+\smallskip
+\noindent\small Copyright \copyright\ 2026 Haobo Ma and Wenlin Zhang.
+Licensed under Creative Commons Attribution 4.0 International (CC BY 4.0).
+\end{document}

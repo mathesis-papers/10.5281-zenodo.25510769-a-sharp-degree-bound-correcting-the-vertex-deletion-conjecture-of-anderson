@@ -1,0 +1,121 @@
+{
+  "nodes": [
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s1",
+      "contributor": null,
+      "identity": "collected:anderson-et-al-2023-orientable-total-domination-conjecture-2-7:2:s1",
+      "kind": "paper",
+      "label": "Theorem",
+      "lean_source": {
+        "revision": "841a70f9d4ad002247562940bc2e10f24200d499",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/841a70f9d4ad002247562940bc2e10f24200d499/D5/S3/Combinatorics/Graph/Domination/AndersonEtAlOrientableDeletionRefutation.lean"
+      },
+      "lineage": "collected:anderson-et-al-2023-orientable-total-domination-conjecture-2-7:s1",
+      "macros": {
+        "\\DOM": "\\operatorname{DOM}_t"
+      },
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "anderson-et-al-2023-orientable-total-domination-conjecture-2-7",
+      "scope": "in_scope",
+      "statement": "Let $G$ be a finite simple connected graph and $v$ a vertex of degree\n$d$ such that $G-v$ is connected and contains a cycle. For the upper\norientable total domination number $\\DOM$, the sharp bounds are\n\\[\n 0\\le\\DOM(G)-\\DOM(G-v)\\le\n \\begin{cases}1&d=1,\\\\ d+1&d\\ge2.\\end{cases}\n\\]\nThe upper bound is attained for every $d\\ge1$ with $G-v$ unicyclic.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "A sharp degree bound correcting the vertex deletion conjecture of Anderson, Dravec, Johnston and Kuenzel on upper orientable total domination",
+      "toolchain": null,
+      "version": 2,
+      "work": "anderson-et-al-2023-orientable-total-domination-conjecture-2-7"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s2",
+      "contributor": null,
+      "identity": "collected:anderson-et-al-2023-orientable-total-domination-conjecture-2-7:2:s2",
+      "kind": "paper",
+      "label": "Lemma",
+      "lean_source": {
+        "revision": "841a70f9d4ad002247562940bc2e10f24200d499",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/841a70f9d4ad002247562940bc2e10f24200d499/D5/S3/Combinatorics/Graph/Domination/AndersonEtAlOrientableDeletionRefutation.lean"
+      },
+      "lineage": "collected:anderson-et-al-2023-orientable-total-domination-conjecture-2-7:s2",
+      "macros": {
+        "\\DOM": "\\operatorname{DOM}_t"
+      },
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "anderson-et-al-2023-orientable-total-domination-conjecture-2-7",
+      "scope": "in_scope",
+      "statement": "Let $D$ be any orientation of a finite simple connected graph $H$\ncontaining a cycle. If $D$ has $s$ sources, some set of at most\n$\\DOM(H)+s$ vertices supplies an in-neighbor in $D$ to every nonsource,\nwhere $\\DOM(H)$ is the upper orientable total domination number.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "A sharp degree bound correcting the vertex deletion conjecture of Anderson, Dravec, Johnston and Kuenzel on upper orientable total domination",
+      "toolchain": null,
+      "version": 2,
+      "work": "anderson-et-al-2023-orientable-total-domination-conjecture-2-7"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s3",
+      "contributor": null,
+      "identity": "collected:anderson-et-al-2023-orientable-total-domination-conjecture-2-7:2:s3",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "841a70f9d4ad002247562940bc2e10f24200d499",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/841a70f9d4ad002247562940bc2e10f24200d499/D5/S3/Combinatorics/Graph/Domination/AndersonEtAlOrientableDeletionRefutation.lean"
+      },
+      "lineage": "collected:anderson-et-al-2023-orientable-total-domination-conjecture-2-7:s3",
+      "macros": {
+        "\\DOM": "\\operatorname{DOM}_t"
+      },
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "anderson-et-al-2023-orientable-total-domination-conjecture-2-7",
+      "scope": "in_scope",
+      "statement": "For $k\\ge1$, take a triangle $ryzr$, paths $va_i b_i r$ with a\nleaf $c_i$ at $b_i$ for $1\\le i\\le k$, and either the edge $zv$\nor the path $ruv$ and a leaf at $z$. All added vertices are distinct\nexcept for the common endpoints. The minimum TD-set sizes over valid\norientations fill the integer intervals $[k+3,2k+4]$ and $[k+4,2k+5]$,\nrespectively.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "A sharp degree bound correcting the vertex deletion conjecture of Anderson, Dravec, Johnston and Kuenzel on upper orientable total domination",
+      "toolchain": null,
+      "version": 2,
+      "work": "anderson-et-al-2023-orientable-total-domination-conjecture-2-7"
+    }
+  ]
+}
